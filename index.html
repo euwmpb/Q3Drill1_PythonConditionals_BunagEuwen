@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <title>Euwen's Avg Calc</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            width: 350px;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+            text-align: center;
+        }
+        h2 {
+            margin: 0;
+            margin-bottom: 10px;
+            color: #222;
+        }
+        p {
+            margin-top: 0;
+            color: #555;
+            font-size: 14px;
+        }
+        input {
+            width: 90%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 14px;
+            outline: none;
+        }
+        input:focus {
+            border-color: #2563eb;
+        }
+        button {
+            width: 95%;
+            padding: 10px;
+            margin-top: 8px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #1d4ed8;
+        }
+        #result {
+            margin-top: 18px;
+            font-weight: bold;
+            padding: 12px;
+            border-radius: 8px;
+            background: #f1f5f9;
+            color: #111;
+            min-height: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h2>Euwen's Avg Calc</h2>
+        <p>Put your 2 scores here:</p>
+
+        <input id="num1" type="number" placeholder="Score 1"><br><br>
+        <input id="num2" type="number" placeholder="Score 2"><br><br>
+
+        <button py-click="compute_average">Go</button>
+
+        <p id="result"></p>
+
+        <script type="py" src="main.py"></script>
+    </div>
+</body>
+</html>
